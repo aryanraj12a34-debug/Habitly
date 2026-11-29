@@ -1,0 +1,6 @@
+{
+  "name": "Habitly",
+  "description": "A daily habit tracker with habit cards, streak tracking, a weekly progress chart, and light/dark mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
